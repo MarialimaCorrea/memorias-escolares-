@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Um espaço para guardar memórias, aprendizados e textos de uma trajetória escolar.">
+  <title>Meu pequeno universo | Memórias</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Voltar ao início"><span class="brand-mark">✳</span> meu pequeno universo</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#inicio" class="nav-link active">início</a>
+      <a href="#memorias" class="nav-link">memórias</a>
+      <a href="#redacoes" class="nav-link">redações</a>
+      <a href="#sobre" class="nav-link">sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> arquivo afetivo • 2023—2026</p>
+        <h1>Um pouco de tudo<br>que <em>me trouxe até aqui.</em></h1>
+        <p class="hero-text">Entre páginas, fotografias, ideias e descobertas, existe uma história que merece ser guardada. Esta é a minha.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#memorias">Explorar memórias <span>↗</span></a>
+          <a class="text-link" href="#redacoes">Ver minhas redações <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>feito de lembranças<br>e um tantinho de saudade</span></div>
+      </div>
+
+      <div class="hero-art" aria-label="Colagem decorativa de lembranças">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="blob blob-purple"></div><div class="blob blob-green"></div>
+        <div class="sticker sticker-top">colecionando<br>momentos ♡</div>
+        <div class="photo-card photo-main">
+          <div class="photo-placeholder"><span>✿</span><small>sua foto favorita<br>entra aqui</small></div>
+          <div class="photo-caption">um capítulo de cada vez</div>
+        </div>
+        <div class="photo-card photo-small">
+          <div class="mini-art">✳</div><span>memórias<br>em construção</span>
+        </div>
+        <div class="sticker sticker-bottom">keep this<br>feeling!</div>
+        <span class="sparkle sparkle-a">✧</span><span class="sparkle sparkle-b">✳</span><span class="sparkle sparkle-c">✦</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <p>não é só sobre chegar ao fim.</p>
+      <p>é sobre tudo o que aconteceu <em>no caminho.</em></p>
+    </section>
+
+    <section class="section-wrap memories-section" id="memorias">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / linha do tempo</p><h2>Pequenos capítulos,<br><em>grandes lembranças.</em></h2></div>
+        <p class="section-description">Uma viagem por fases, pessoas, descobertas e versões de mim que foram surgindo ao longo dos anos.</p>
+      </div>
+      <div class="timeline" id="timeline">
+        <article class="memory-card memory-lilac">
+          <span class="memory-number">01</span><span class="memory-icon">✿</span>
+          <p class="memory-date">começo de tudo</p><h3>Infância</h3>
+          <p>As primeiras descobertas, brincadeiras e lembranças que fazem parte de quem sou.</p>
+          <button class="memory-open" data-memory="infancia">Abrir capítulo <span>↗</span></button>
+        </article>
+        <article class="memory-card memory-blue">
+          <span class="memory-number">02</span><span class="memory-icon">☁</span>
+          <p class="memory-date">novas descobertas</p><h3>Ensino Fundamental</h3>
+          <p>Amizades, aprendizados e experiências que marcaram uma fase importante.</p>
+          <button class="memory-open" data-memory="fundamental">Abrir capítulo <span>↗</span></button>
+        </article>
+        <article class="memory-card memory-green">
+          <span class="memory-number">03</span><span class="memory-icon">✳</span>
+          <p class="memory-date">2023 / 1º ano</p><h3>Novos começos</h3>
+          <p>O início de uma etapa diferente, cheia de expectativas e coisas para descobrir.</p>
+          <button class="memory-open" data-memory="primeiro">Abrir capítulo <span>↗</span></button>
+        </article>
+        <article class="memory-card memory-violet">
+          <span class="memory-number">04</span><span class="memory-icon">☆</span>
+          <p class="memory-date">2024 / 2º ano</p><h3>Entre mudanças</h3>
+          <p>Desafios, amadurecimento e momentos que ajudaram a construir novas perspectivas.</p>
+          <button class="memory-open" data-memory="segundo">Abrir capítulo <span>↗</span></button>
+        </article>
+        <article class="memory-card memory-mint">
+          <span class="memory-number">05</span><span class="memory-icon">♡</span>
+          <p class="memory-date">2025–2026 / 3º ano</p><h3>O último capítulo?</h3>
+          <p>O encerramento de um ciclo e a vontade de levar as melhores lembranças comigo.</p>
+          <button class="memory-open" data-memory="terceiro">Abrir capítulo <span>↗</span></button>
+        </article>
+      </div>
+      <p class="small-hint">✎ Dica: depois, troque os textos e acrescente suas fotografias em cada capítulo.</p>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-decoration">“</span>
+      <p>Algumas fases passam.<br><em>O que elas deixam na gente, não.</em></p>
+      <span class="quote-credit">— uma lembrança para guardar</span>
+    </section>
+
+    <section class="section-wrap essays-section" id="redacoes">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / palavras que ficaram</p><h2>Ideias que ganharam<br><em>forma no papel.</em></h2></div>
+        <p class="section-description">Um cantinho para reunir minhas produções textuais. Cada redação representa uma ideia, uma reflexão e um pouco do que aprendi.</p>
+      </div>
+      <div class="essay-toolbar">
+        <label class="search-box"><span>⌕</span><input id="essaySearch" type="search" placeholder="Buscar por tema ou título..." aria-label="Buscar redações"></label>
+        <span class="essay-count"><strong id="essayCount">15</strong> textos no portfólio</span>
+      </div>
+      <div class="essay-grid" id="essayGrid"></div>
+      <p class="small-hint">✎ Os 15 cartões já estão preparados. Substitua os temas e os textos de exemplo pelos seus.</p>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <div class="about-inner">
+        <div class="about-stamp">feito<br>com<br>memória <span>✳</span></div>
+        <div><p class="eyebrow">uma nota para o futuro</p><h2>O fim de uma etapa.<br><em>O começo de tantas outras.</em></h2>
+        <p class="about-copy">Este espaço reúne um pouco da minha caminhada: as lembranças que me acompanham, os desafios que enfrentei e tudo aquilo que ainda quero descobrir. Que eu nunca perca a curiosidade de aprender e a coragem de começar de novo.</p>
+        <p class="signature">com carinho, <span>seu nome aqui ♡</span></p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><span>✳ meu pequeno universo</span><span>uma história em constante construção • 2026</span><a href="#inicio">voltar ao topo ↑</a></footer>
+
+  <dialog class="modal" id="memoryModal">
+    <button class="modal-close" data-close aria-label="Fechar">×</button>
+    <p class="eyebrow" id="memoryEyebrow">capítulo</p><h2 id="memoryTitle">Título</h2>
+    <p id="memoryText">Texto do capítulo.</p>
+    <div class="modal-photo-note">✿ Aqui você pode adicionar fotos e contar uma lembrança especial.</div>
+  </dialog>
+  <dialog class="modal essay-modal" id="essayModal">
+    <button class="modal-close" data-close aria-label="Fechar">×</button>
+    <p class="eyebrow" id="essayModalNumber">REDAÇÃO 01</p><h2 id="essayModalTitle">Título da redação</h2>
+    <div class="essay-modal-content" id="essayModalContent"></div>
+  </dialog>
+  <script src="js/script.js"></script>
+</body>
+</html>
